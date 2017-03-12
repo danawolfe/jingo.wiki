@@ -1,4 +1,4 @@
 * First  
-** [[First Section First Page]]
+1 [[First Section First Page]]  
 * Second  
 * Third  
